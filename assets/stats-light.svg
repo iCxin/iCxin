@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="260" viewBox="0 0 1600 260" role="img">
 <title>iCxin · specification strip (light)</title>
-<desc>iCxin's GitHub snapshot as a flat specification sheet: 12 public repositories, 7 stars, 61 contributions in the last 90 days, the language mix by byte share and the daily contribution trace. Source: https://github.com/iCxin (api.github.com).</desc>
+<desc>iCxin's GitHub snapshot as a flat specification sheet: 13 public repositories, 8 stars, 66 contributions in the last 90 days, the language mix by byte share and the daily contribution trace. Source: https://github.com/iCxin (api.github.com).</desc>
 <g id="sheet">
 <rect x="0" y="0" width="1600" height="260" fill="#F4F1EA"/>
 </g>
 <g id="header">
-<text x="64" y="32" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215" letter-spacing="2.24">SPECIFICATION · UPDATED 2026-12-09</text>
+<text x="64" y="32" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215" letter-spacing="2.24">SPECIFICATION · UPDATED 2026-12-10</text>
 <text x="1536" y="32" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end" letter-spacing="2.24">SCALE 1:1</text>
 <line x1="0" y1="46" x2="1600" y2="46" stroke="#D5CEC0" stroke-width="1"/>
 </g>
 <g id="zone-a">
-<text x="64" y="136" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" fill="#101215" font-weight="700" letter-spacing="-2.88">12</text>
+<text x="64" y="136" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" fill="#101215" font-weight="700" letter-spacing="-2.88">13</text>
 <text x="64" y="164" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="0">PUBLIC REPOS</text>
-<text x="204" y="136" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" fill="#101215" font-weight="700" letter-spacing="-2.88">7</text>
+<text x="204" y="136" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" fill="#101215" font-weight="700" letter-spacing="-2.88">8</text>
 <text x="204" y="164" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="0">STARS</text>
-<text x="304" y="136" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" fill="#101215" font-weight="700" letter-spacing="-2.88">61</text>
+<text x="304" y="136" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" fill="#101215" font-weight="700" letter-spacing="-2.88">66</text>
 <text x="304" y="164" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="0">CONTRIBUTIONS</text>
 <text x="304" y="182" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="0">LAST 90 DAYS</text>
 <line x1="190" y1="76" x2="190" y2="190" stroke="#D5CEC0" stroke-width="1"/>
@@ -23,12 +23,12 @@
 </g>
 <g id="zone-b">
 <text x="470" y="84" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="2.24">LANGUAGE MIX · BY BYTES</text>
-<rect x="470" y="96" width="122.3" height="14" fill="#D93E24"/>
-<rect x="593.3" y="96" width="109.47" height="14" fill="#101215"/>
-<rect x="703.77" y="96" width="108.07" height="14" fill="#6E6A62"/>
-<rect x="812.84" y="96" width="50.53" height="14" fill="#6E6A62" opacity="0.70"/>
-<rect x="864.37" y="96" width="45.82" height="14" fill="#6E6A62" opacity="0.45"/>
-<rect x="911.19" y="96" width="68.81" height="14" fill="#D5CEC0"/>
+<rect x="470" y="96" width="119.98" height="14" fill="#D93E24"/>
+<rect x="590.98" y="96" width="107.38" height="14" fill="#101215"/>
+<rect x="699.37" y="96" width="106.01" height="14" fill="#6E6A62"/>
+<rect x="806.38" y="96" width="49.56" height="14" fill="#6E6A62" opacity="0.70"/>
+<rect x="856.94" y="96" width="44.94" height="14" fill="#6E6A62" opacity="0.45"/>
+<rect x="902.87" y="96" width="77.13" height="14" fill="#D5CEC0"/>
 <line x1="470" y1="120" x2="980" y2="120" stroke="#D5CEC0" stroke-width="1"/>
 <line x1="470" y1="120" x2="470" y2="124" stroke="#D5CEC0" stroke-width="1"/>
 <line x1="597.5" y1="120" x2="597.5" y2="124" stroke="#D5CEC0" stroke-width="1"/>
@@ -37,19 +37,19 @@
 <line x1="980" y1="120" x2="980" y2="124" stroke="#D5CEC0" stroke-width="1"/>
 <rect x="470" y="145" width="9" height="9" fill="#D93E24"/>
 <text x="487" y="152" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215">TypeScript</text>
-<text x="707" y="152" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">24.1%</text>
+<text x="707" y="152" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">23.6%</text>
 <rect x="470" y="167" width="9" height="9" fill="#101215"/>
 <text x="487" y="174" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215">Rust</text>
-<text x="707" y="174" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">21.7%</text>
+<text x="707" y="174" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">21.3%</text>
 <rect x="470" y="189" width="9" height="9" fill="#6E6A62"/>
 <text x="487" y="196" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215">C++</text>
-<text x="707" y="196" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">21.4%</text>
+<text x="707" y="196" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">21.0%</text>
 <rect x="725" y="145" width="9" height="9" fill="#6E6A62" opacity="0.70"/>
 <text x="742" y="152" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215">JavaScript</text>
-<text x="962" y="152" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">10.1%</text>
+<text x="962" y="152" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">9.9%</text>
 <rect x="725" y="167" width="9" height="9" fill="#6E6A62" opacity="0.45"/>
 <text x="742" y="174" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#101215">Python</text>
-<text x="962" y="174" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">9.2%</text>
+<text x="962" y="174" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" text-anchor="end">9.0%</text>
 </g>
 <g id="zone-c">
 <text x="1020" y="84" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="2.24">CONTRIBUTIONS · 90 DAYS</text>
@@ -65,8 +65,8 @@
 <rect x="1068" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1073" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1079" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1085" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1091" y="185.29" width="2" height="16.71" fill="#101215" opacity="0.55"/>
+<rect x="1085" y="185.29" width="2" height="16.71" fill="#101215" opacity="0.55"/>
+<rect x="1091" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1096" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1102" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1108" y="198" width="1" height="4" fill="#D5CEC0"/>
@@ -89,18 +89,18 @@
 <rect x="1205" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1211" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1217" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1223" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1228" y="185.29" width="2" height="16.71" fill="#101215" opacity="0.55"/>
+<rect x="1223" y="185.29" width="2" height="16.71" fill="#101215" opacity="0.55"/>
+<rect x="1228" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1234" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1240" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1245" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1251" y="142.94" width="2" height="59.06" fill="#101215" opacity="0.55"/>
+<rect x="1245" y="142.94" width="2" height="59.06" fill="#101215" opacity="0.55"/>
+<rect x="1251" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1257" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1263" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1268" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1274" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1280" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1286" y="185.29" width="2" height="16.71" fill="#101215" opacity="0.55"/>
+<rect x="1280" y="185.29" width="2" height="16.71" fill="#101215" opacity="0.55"/>
+<rect x="1286" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1291" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1297" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1303" y="198" width="1" height="4" fill="#D5CEC0"/>
@@ -109,13 +109,13 @@
 <rect x="1320" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1326" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1331" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1337" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1343" y="176.82" width="2" height="25.18" fill="#101215" opacity="0.55"/>
-<rect x="1349" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1354" y="172.59" width="2" height="29.41" fill="#101215" opacity="0.55"/>
-<rect x="1360" y="126" width="2" height="76" fill="#D93E24"/>
-<rect x="1366" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1372" y="151.41" width="2" height="50.59" fill="#101215" opacity="0.55"/>
+<rect x="1337" y="176.82" width="2" height="25.18" fill="#101215" opacity="0.55"/>
+<rect x="1343" y="198" width="1" height="4" fill="#D5CEC0"/>
+<rect x="1349" y="172.59" width="2" height="29.41" fill="#101215" opacity="0.55"/>
+<rect x="1354" y="126" width="2" height="76" fill="#D93E24"/>
+<rect x="1360" y="198" width="1" height="4" fill="#D5CEC0"/>
+<rect x="1366" y="151.41" width="2" height="50.59" fill="#101215" opacity="0.55"/>
+<rect x="1372" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1377" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1383" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1389" y="198" width="1" height="4" fill="#D5CEC0"/>
@@ -143,10 +143,10 @@
 <rect x="1515" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1521" y="198" width="1" height="4" fill="#D5CEC0"/>
 <rect x="1526" y="198" width="1" height="4" fill="#D5CEC0"/>
-<rect x="1532" y="198" width="1" height="4" fill="#D5CEC0"/>
+<rect x="1532" y="176.82" width="2" height="25.18" fill="#101215" opacity="0.55"/>
 <text x="1020.87" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">SEP</text>
-<text x="1135.53" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">OCT</text>
-<text x="1313.27" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">NOV</text>
-<text x="1485.27" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">DEC</text>
+<text x="1129.8" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">OCT</text>
+<text x="1307.53" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">NOV</text>
+<text x="1479.53" y="226" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#6E6A62" letter-spacing="1.6">DEC</text>
 </g>
 </svg>
